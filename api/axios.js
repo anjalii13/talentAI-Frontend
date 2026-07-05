@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const api = axios.create({
-  baseURL: "http://localhost:5003",
+   baseURL: "https://motivated-harmony-production-a999.up.railway.app",
 });
 
 api.interceptors.request.use(
